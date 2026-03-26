@@ -1,0 +1,88 @@
+/* Umum untuk body */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f9fa; /* Warna latar belakang yang terang */
+}
+
+/* Judul utama */
+h2 {
+    color: #333;
+    text-align: center;
+    font-size: 24px;
+}
+
+/* Judul sub dan link tambah kategori */
+h3 {
+    text-align: center;
+    font-size: 18px;
+}
+
+h3 a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+}
+
+h3 a:hover {
+    color: #0056b3;
+}
+
+/* Styling untuk tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Memberikan bayangan untuk efek kedalaman */
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #f1f3f5;
+    color: #333;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9; /* Warna latar belakang baris genap lebih terang */
+}
+
+tr:hover {
+    background-color: #f1f3f5; /* Efek hover lebih halus */
+}
+
+/* Styling untuk link aksi */
+td a {
+    text-decoration: none;
+    color: #28a745;
+    margin-right: 10px;
+}
+
+td a:hover {
+    color: #218838;
+}
+
+/* Konfirmasi Hapus */
+td a:active {
+    color: #dc3545;
+}
+
+/* Tambahan untuk tombol simpan jika diperlukan */
+button {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
